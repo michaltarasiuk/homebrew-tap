@@ -1,28 +1,28 @@
 class Otui < Formula
   desc "Terminal app for viewing OpenTelemetry traces, metrics, and logs"
   homepage "https://github.com/michaltarasiuk/otui"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/michaltarasiuk/otui/releases/download/v0.8.0/otui-darwin-arm64.tar.gz"
-      sha256 "73b47fd641ed7d26c5789130df2d5c4c29dca827623687632590d2386dc8ebe5"
+      url "https://github.com/michaltarasiuk/otui/releases/download/v0.9.0/otui-darwin-arm64.tar.gz"
+      sha256 "dacf3177c6c630e3308fc0e427510a82f6bb4684d11610ffb928ade43e161951"
     end
     on_intel do
-      url "https://github.com/michaltarasiuk/otui/releases/download/v0.8.0/otui-darwin-x64.tar.gz"
-      sha256 "a6d503ec4fcb3ec0eabe403bcb79c57f11bc92a8476f88405f9d77979ad08615"
+      url "https://github.com/michaltarasiuk/otui/releases/download/v0.9.0/otui-darwin-x64.tar.gz"
+      sha256 "b31669da80b0b83d25e2eb819295d958e257ead67a4a0216da3cf071b20352bc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/michaltarasiuk/otui/releases/download/v0.8.0/otui-linux-arm64.tar.gz"
-      sha256 "9098a4e1effc6293b6f6c37d4667fb9e4b9148e94f031479816650ea3c1fc83f"
+      url "https://github.com/michaltarasiuk/otui/releases/download/v0.9.0/otui-linux-arm64.tar.gz"
+      sha256 "74285ef45456b5bcd6173d70c2874e5987042b2f5943f5b5e1a1c36b04095cac"
     end
     on_intel do
-      url "https://github.com/michaltarasiuk/otui/releases/download/v0.8.0/otui-linux-x64.tar.gz"
-      sha256 "b899716bf06251e15e8905308b850c7530c6a3d680a084dff2dc19b2c59d23a3"
+      url "https://github.com/michaltarasiuk/otui/releases/download/v0.9.0/otui-linux-x64.tar.gz"
+      sha256 "3f265ef37e45a35a8179391dfa750eec7f9a3ddbb4bb6428a4b1f51ac2b1bb17"
     end
   end
 
